@@ -7,7 +7,7 @@
     prefix
     ros2_control_hardware_type:=mock
     ip_address:=192.168.1.253
-    port:=28283
+    port:=50300
     is_async:=false
     scheduling_policy:=detached
     thread_priority:=50
